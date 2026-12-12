@@ -1,0 +1,419 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ece3d1">
+  <meta name="description" content="An editorial field guide to Sri Lanka: ancient places, tea country, wild landscapes, and the Indian Ocean coast.">
+  <title>Sri Lanka — Nehar Travels</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@11..100,400;11..100,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./site-content.js" defer></script>
+  <script src="./floating-actions.js" defer></script>
+  <script src="./site-listings.js" defer></script>
+  <script src="./script.js" defer></script>
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+
+  <div class="site" id="site">
+    <header class="site-nav" id="top" aria-label="Main navigation">
+      <button class="nav-action menu-trigger" type="button" aria-expanded="false" aria-controls="menu-panel">
+        <span class="menu-mark" aria-hidden="true"><i></i><i></i></span>
+        <span class="nav-word">MENU</span>
+      </button>
+      <a class="wordmark" href="#home" aria-label="Nehar Travels home">
+        <span class="wordmark-title">Nehar Travels</span>
+        <span class="wordmark-subtitle">JOURNEYS IN SRI LANKA</span>
+      </a>
+      <div class="nav-right">
+        <button class="nav-action search-trigger" type="button" aria-expanded="false" aria-controls="search-panel">
+          <svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="6.4"></circle><path d="m15.5 15.5 4.2 4.2"></path></svg>
+          <span class="nav-word">SEARCH</span>
+        </button>
+        <a class="nav-quote-button" href="quote.html">
+          <span class="quote-long">GET MY FREE QUOTE</span>
+          <span class="quote-short">FREE QUOTE</span>
+          <span aria-hidden="true">↗</span>
+        </a>
+      </div>
+    </header>
+
+    <nav class="nav-panel" id="menu-panel" aria-label="Explore the island" hidden>
+      <a href="quote.html">Get my free quote <span>↗</span></a>
+      <a href="packages.html">Tour packages <span>01</span></a>
+      <a href="destinations.html">Destinations <span>02</span></a>
+      <a href="#reviews">Reviews <span>03</span></a>
+      <a href="#about">About <span>04</span></a>
+      <a href="#contact">Contact us <span>05</span></a>
+      <a href="#faq">FAQ <span>06</span></a>
+    </nav>
+    <form class="search-panel" id="search-panel" role="search" hidden>
+      <label for="site-search">FIND YOUR KIND OF JOURNEY</label>
+      <div class="search-row">
+        <input id="site-search" type="search" placeholder="Tea country, coast, wildlife…" autocomplete="off">
+        <button type="submit" aria-label="Go to island highlights">
+          <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h15M13 5l7 7-7 7"></path></svg>
+        </button>
+      </div>
+    </form>
+
+    <main id="page-content">
+      <section class="hero" id="home" aria-labelledby="hero-title">
+        <div class="hero-stage">
+          <img class="hero-photo" src="https://images.unsplash.com/photo-1559038331-02f4bae92a3d?auto=format&amp;fit=crop&amp;w=2400&amp;q=88" alt="Sigiriya rising above the green forest canopy at dawn" fetchpriority="high">
+          <div class="hero-tint" aria-hidden="true"></div>
+          <div class="hero-title-block">
+            <p class="eyebrow hero-eyebrow" data-cms-key="home.hero.eyebrow">A LITTLE ISLAND, A WORLD OF ITS OWN</p>
+            <h1 id="hero-title" class="hero-title" data-hero-title data-cms-key="home.hero.title">SRI LANKA</h1>
+            <p class="hero-deck" data-cms-key="home.hero.deck">CULTURE · WILDERNESS · THE INDIAN OCEAN</p>
+          </div>
+          <a class="map-pill" href="quote.html">
+            <svg aria-hidden="true" viewBox="0 0 24 24"><path d="m21 3-7.3 18-3.9-7.8L2 9.3 21 3Z"></path><path d="m9.8 13.2 5.3-5.3"></path></svg>
+            <span data-cms-key="home.hero.cta">GET MY FREE QUOTE</span>
+            <svg class="pill-arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h15M13 5l7 7-7 7"></path></svg>
+          </a>
+        </div>
+        <div class="hero-melt" aria-hidden="true"></div>
+        <span class="hero-index">06° 55′ N &nbsp; 79° 52′ E</span>
+      </section>
+
+      <section class="quote-section" id="quote" aria-labelledby="quote-title">
+        <div class="quote-shell reveal-group">
+          <div class="quote-heading">
+            <p class="eyebrow rust-label">A GOOD TRIP STARTS WITH A FEW DETAILS</p>
+            <h2 class="editorial-title" id="quote-title"><span data-word>LET'S FIND</span> <span data-word>YOUR ISLAND PACE</span></h2>
+            <p data-cms-key="home.inquiry.description">Share the outline. We’ll help shape the rest around the places you want to see.</p>
+          </div>
+          <form class="quick-quote-form" id="quick-quote-form">
+            <label>ARRIVAL<input type="date" name="arrival"></label>
+            <label>DEPARTURE<input type="date" name="departure"></label>
+            <label>TRAVELERS
+              <select name="travelers" required>
+                <option value="" selected disabled>Choose group size</option>
+                <option>Just me</option>
+                <option>2 travelers</option>
+                <option>3–4 travelers</option>
+                <option>5 or more</option>
+              </select>
+            </label>
+            <label>TRAVEL STYLE
+              <select name="style" required>
+                <option value="" selected disabled>Choose a starting point</option>
+                <option value="Culture &amp; highlands">Culture &amp; highlands</option>
+                <option value="Wildlife &amp; wilderness">Wildlife &amp; wilderness</option>
+                <option value="Southern coast">Southern coast</option>
+                <option value="A little of everything">A little of everything</option>
+              </select>
+            </label>
+            <button type="submit">GET MY FREE QUOTE <span aria-hidden="true">↗</span></button>
+            <p class="quick-quote-status" id="quick-quote-status" role="status" aria-live="polite">Free to enquire · No commitment · Your details are only used if you submit the full form.</p>
+          </form>
+        </div>
+      </section>
+
+      <section class="statement section-screen" id="statement" aria-labelledby="statement-title">
+        <div class="statement-inner reveal-group">
+          <p class="eyebrow rust-label">ONE ISLAND · MANY WORLDS</p>
+          <h2 id="statement-title" class="statement-title">
+            <span class="statement-line"><span class="word" data-word>ONE</span><span class="photo-pill photo-pill-tea" role="img" aria-label="Rolling tea gardens in the Sri Lankan highlands"></span><span class="word" data-word>ISLAND</span></span>
+            <span class="statement-line"><span class="word" data-word>A THOUSAND</span></span>
+            <span class="statement-line"><span class="word" data-word>WAYS TO</span><span class="photo-pill photo-pill-train" role="img" aria-label="A blue train crossing the green hill country"></span><span class="word" data-word>WANDER</span></span>
+          </h2>
+          <div class="island-emblem" aria-hidden="true">
+            <svg viewBox="0 0 72 72" fill="none">
+              <circle cx="36" cy="36" r="31.5"></circle>
+              <circle cx="36" cy="36" r="26.5"></circle>
+              <path d="M38.2 17.5 43 21l-.9 5.5 4.6 4.3-2.1 5.6 2.4 4.1-3.8 4.8-1.1 6.6-4.6 5.4-3.7-4.1-1.5-5.1-4.9-3.4 1.3-5.2-3.2-5.4 4.2-3.3-.1-5.4 4.4-2.5Z"></path>
+              <path d="m29 24-4 2.7M45.3 46l-4.8 4"></path>
+            </svg>
+          </div>
+          <p class="statement-note">A field guide to the island's quieter wonders.</p>
+        </div>
+        <span class="section-index">02 / 10</span>
+      </section>
+
+      <section class="field-notes section-screen" id="field-notes" aria-labelledby="facts-title">
+        <div class="facts-shell reveal-group">
+          <div class="facts-rule"><span>FIELD NOTES</span><span>THE ISLAND, IN BRIEF</span></div>
+          <div class="facts-grid">
+            <div class="facts-heading">
+              <p class="eyebrow rust-label">A JOURNEY IN LAYERS</p>
+              <h2 class="facts-title" id="facts-title">
+                <span class="title-line" data-word>THE</span>
+                <span class="title-line" data-word>ISLAND</span>
+                <span class="title-line" data-word>IN</span>
+                <span class="title-line" data-word>BETWEEN</span>
+              </h2>
+              <div class="route-seal" aria-hidden="true">
+                <span class="route-ticks"></span>
+                <span class="route-play"><i></i></span>
+              </div>
+              <p class="route-caption">A SLOWER WAY THROUGH</p>
+            </div>
+
+            <div class="facts-copy">
+              <p class="intro-copy" data-rise>Sri Lanka rewards an unhurried route. Spend a morning among ancient stone and forest, take the slow train into tea country, then leave a few days for the warm edge of the Indian Ocean.</p>
+              <div class="fact-table" aria-label="Sri Lanka travel highlights">
+                <div class="fact-row" data-rise><span>THE CULTURAL TRIANGLE</span><strong>Stone, story &amp; forest</strong></div>
+                <div class="fact-row" data-rise><span>THE HILL COUNTRY</span><strong>Tea trails &amp; railways</strong></div>
+                <div class="fact-row" data-rise><span>THE SOUTHERN COAST</span><strong>Surf, coves &amp; old forts</strong></div>
+                <div class="fact-row" data-rise><span>THE WILD PLACES</span><strong>Quiet, open horizons</strong></div>
+              </div>
+              <a class="text-link" href="#home">START AT THE BEGINNING <span aria-hidden="true">↗</span></a>
+            </div>
+
+            <figure class="portrait-frame">
+              <img class="portrait-image" src="https://images.unsplash.com/photo-1677741447050-e166cf1a1f14?auto=format&amp;fit=crop&amp;w=1000&amp;q=85" alt="An Asian elephant moving through green forest in Sri Lanka" loading="lazy">
+              <figcaption><span>IN THE WILD</span><span>01 — 03</span></figcaption>
+            </figure>
+          </div>
+          <footer class="field-footer">
+            <span>NEHAR TRAVELS · SRI LANKA</span>
+            <span>IMAGES VIA <a href="https://unsplash.com" target="_blank" rel="noreferrer">UNSPLASH</a></span>
+            <a href="#home">BACK TO TOP ↑</a>
+          </footer>
+        </div>
+        <span class="section-index">03 / 10</span>
+      </section>
+
+      <section class="content-section packages-section" id="packages" aria-labelledby="packages-title">
+        <div class="content-shell reveal-group">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow rust-label">THOUGHTFUL ROUTES · MADE YOURS</p>
+              <h2 class="editorial-title" id="packages-title"><span data-word>FIND YOUR</span> <span data-word>OWN PACE</span></h2>
+            </div>
+            <p class="section-intro">A few ways into the island. Each route is a starting point, ready to be shaped around your days.</p>
+          </div>
+          <div class="package-grid">
+            <article class="package-card" style="--card-delay: 0ms">
+              <div class="package-image-wrap">
+                <img src="https://images.unsplash.com/photo-1559038331-02f4bae92a3d?auto=format&amp;fit=crop&amp;w=1100&amp;q=84" alt="Sigiriya above the forest at first light" loading="lazy">
+                <span class="image-number">01 / CULTURE &amp; HIGHLANDS</span>
+              </div>
+              <div class="package-meta"><span>8 DAYS</span><span>ANCIENT PLACES · TEA COUNTRY</span></div>
+              <h3 class="package-title" data-word>THE ISLAND IN LAYERS</h3>
+              <p>From the Cultural Triangle to the misty highlands, with time for unhurried mornings along the way.</p>
+              <a href="quote.html?route=island-in-layers" class="text-link">ASK ABOUT THIS ROUTE <span aria-hidden="true">↗</span></a>
+            </article>
+            <article class="package-card" style="--card-delay: 130ms">
+              <div class="package-image-wrap">
+                <img src="https://images.unsplash.com/photo-1677741447050-e166cf1a1f14?auto=format&amp;fit=crop&amp;w=1100&amp;q=84" alt="An Asian elephant in its forest habitat" loading="lazy">
+                <span class="image-number">02 / WILDLIFE &amp; WILDERNESS</span>
+              </div>
+              <div class="package-meta"><span>10 DAYS</span><span>FOREST · OPEN COUNTRY</span></div>
+              <h3 class="package-title" data-word>FOLLOW THE WILD</h3>
+              <p>Pair quieter wildlife encounters with village paths, ancient stone, and a soft landing by the sea.</p>
+              <a href="quote.html?route=wild-heart" class="text-link">ASK ABOUT THIS ROUTE <span aria-hidden="true">↗</span></a>
+            </article>
+            <article class="package-card" style="--card-delay: 260ms">
+              <div class="package-image-wrap">
+                <img src="https://images.unsplash.com/photo-1704797390682-76479a29dc9a?auto=format&amp;fit=crop&amp;w=1100&amp;q=84" alt="The historic ramparts of Galle beside the Indian Ocean" loading="lazy">
+                <span class="image-number">03 / SOUTHERN COAST</span>
+              </div>
+              <div class="package-meta"><span>7 DAYS</span><span>OLD FORTS · OCEAN AIR</span></div>
+              <h3 class="package-title" data-word>WHERE LAND MEETS SEA</h3>
+              <p>Take the long way along the coast, between fort walls, salt air, and days with nothing on the clock.</p>
+              <a href="quote.html?route=coast-country" class="text-link">ASK ABOUT THIS ROUTE <span aria-hidden="true">↗</span></a>
+            </article>
+          </div>
+          <div class="packages-note"><span>ALL ROUTES CAN BE TAILORED</span><a href="packages.html">VIEW ALL ROUTES <span aria-hidden="true">↗</span></a></div>
+        </div>
+      </section>
+
+      <section class="content-section destinations-section" id="destinations" aria-labelledby="destinations-title">
+        <div class="content-shell reveal-group">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow rust-label">A FEW PLACES TO BEGIN</p>
+              <h2 class="editorial-title" id="destinations-title"><span data-word>THE ISLAND,</span> <span data-word>BY PLACE</span></h2>
+            </div>
+            <p class="section-intro">From forest-fringed landmarks to cool green hills and an ocean-facing old town.</p>
+          </div>
+          <div class="destination-grid">
+            <a class="destination-card destination-wide" href="destinations.html#sigiriya">
+              <img src="https://images.unsplash.com/photo-1559038331-02f4bae92a3d?auto=format&amp;fit=crop&amp;w=1500&amp;q=85" alt="Sigiriya rock fortress above the jungle canopy" loading="lazy">
+              <span class="destination-index">01 · CULTURAL TRIANGLE</span>
+              <span class="destination-name">SIGIRIYA <i>↗</i></span>
+              <span class="destination-caption">STONE, SKY &amp; FOREST</span>
+            </a>
+            <a class="destination-card" href="destinations.html#ella">
+              <img src="https://images.unsplash.com/photo-1559038267-bfa6d8d3a160?auto=format&amp;fit=crop&amp;w=1000&amp;q=85" alt="A blue train traveling through Sri Lanka's green highlands" loading="lazy">
+              <span class="destination-index">02 · HILL COUNTRY</span>
+              <span class="destination-name">ELLA <i>↗</i></span>
+              <span class="destination-caption">TEA TRAILS &amp; RAILWAYS</span>
+            </a>
+            <a class="destination-card" href="destinations.html#galle">
+              <img src="https://images.unsplash.com/photo-1704797390682-76479a29dc9a?auto=format&amp;fit=crop&amp;w=1000&amp;q=85" alt="Galle Fort's coastal ramparts and white lighthouse" loading="lazy">
+              <span class="destination-index">03 · SOUTHERN COAST</span>
+              <span class="destination-name">GALLE <i>↗</i></span>
+              <span class="destination-caption">OLD WALLS, OPEN WATER</span>
+            </a>
+            <a class="destination-card destination-wide" href="destinations.html#kandy">
+              <img src="https://images.unsplash.com/photo-1665849050332-8d5d7e59afb6?auto=format&amp;fit=crop&amp;w=1500&amp;q=85" alt="The Temple of the Sacred Tooth Relic in Kandy" loading="lazy">
+              <span class="destination-index">04 · HILL COUNTRY</span>
+              <span class="destination-name">KANDY <i>↗</i></span>
+              <span class="destination-caption">GARDENS, HILLS &amp; HERITAGE</span>
+            </a>
+          </div>
+          <a class="text-link all-destinations-link" href="destinations.html">VIEW ALL DESTINATIONS <span aria-hidden="true">↗</span></a>
+        </div>
+      </section>
+
+      <section class="content-section reviews-section" id="reviews" aria-labelledby="reviews-title">
+        <div class="content-shell reveal-group">
+          <div class="section-heading review-heading">
+            <div>
+              <p class="eyebrow rust-label">TRAVELER NOTES · SAMPLE COPY</p>
+              <h2 class="editorial-title" id="reviews-title"><span data-word>THE BEST</span> <span data-word>PARTS</span> <span data-word>STAY WITH YOU</span></h2>
+            </div>
+            <p class="section-intro">A few example guest notes for the page design. Replace these with verified reviews before publishing.</p>
+          </div>
+          <div class="review-controls">
+            <span>NOTES FROM THE ROAD</span>
+            <button class="review-toggle" type="button" aria-controls="reviews-track" aria-pressed="false" aria-label="Pause traveler reviews">PAUSE <span aria-hidden="true">Ⅱ</span></button>
+          </div>
+          <div class="review-marquee" role="region" aria-label="Traveler testimonials">
+            <div class="review-track" id="reviews-track">
+              <div class="review-grid">
+                <article class="review-card">
+                  <div class="review-stars" aria-label="Five out of five stars">★★★★★</div>
+                  <blockquote data-cms-key="home.review.one">“The train through the hills was everything we hoped for. The slower days made the whole trip feel like ours.”</blockquote>
+                  <p class="review-byline">SAMPLE GUEST · HIGHLANDS ROUTE</p>
+                </article>
+                <article class="review-card">
+                  <div class="review-stars" aria-label="Five out of five stars">★★★★★</div>
+                  <blockquote data-cms-key="home.review.two">“We loved how the ancient sites, forest mornings, and time by the sea all fit together without feeling rushed.”</blockquote>
+                  <p class="review-byline">SAMPLE GUEST · ISLAND IN LAYERS</p>
+                </article>
+                <article class="review-card">
+                  <div class="review-stars" aria-label="Five out of five stars">★★★★★</div>
+                  <blockquote data-cms-key="home.review.three">“Every day had a different rhythm. We came home with a camera full of green and no wish to hurry back.”</blockquote>
+                  <p class="review-byline">SAMPLE GUEST · COAST &amp; COUNTRY</p>
+                </article>
+              </div>
+              <div class="review-grid" aria-hidden="true">
+                <article class="review-card">
+                  <div class="review-stars">★★★★★</div>
+                  <blockquote data-cms-key="home.review.one">“The train through the hills was everything we hoped for. The slower days made the whole trip feel like ours.”</blockquote>
+                  <p class="review-byline">SAMPLE GUEST · HIGHLANDS ROUTE</p>
+                </article>
+                <article class="review-card">
+                  <div class="review-stars">★★★★★</div>
+                  <blockquote data-cms-key="home.review.two">“We loved how the ancient sites, forest mornings, and time by the sea all fit together without feeling rushed.”</blockquote>
+                  <p class="review-byline">SAMPLE GUEST · ISLAND IN LAYERS</p>
+                </article>
+                <article class="review-card">
+                  <div class="review-stars">★★★★★</div>
+                  <blockquote data-cms-key="home.review.three">“Every day had a different rhythm. We came home with a camera full of green and no wish to hurry back.”</blockquote>
+                  <p class="review-byline">SAMPLE GUEST · COAST &amp; COUNTRY</p>
+                </article>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="content-section about-section" id="about" aria-labelledby="about-title">
+        <div class="about-shell reveal-group">
+          <figure class="about-image">
+            <img src="https://images.unsplash.com/photo-1559038300-07cb5d6c3d27?auto=format&amp;fit=crop&amp;w=1400&amp;q=85" alt="Rows of tea bushes contouring a Sri Lankan hillside" loading="lazy">
+            <figcaption>THE HILL COUNTRY, IN ITS OWN TIME</figcaption>
+          </figure>
+          <div class="about-copy">
+            <p class="eyebrow rust-label">A NOTE FROM NEHAR TRAVELS</p>
+            <h2 class="editorial-title" id="about-title"><span data-word>TRAVEL</span> <span data-word>WITH ROOM</span> <span data-word>TO FEEL IT</span></h2>
+            <p data-cms-key="home.about.body1">Nehar Travels is built around a simple idea: a good journey leaves space for the place to surprise you. Our sample routes connect landscapes and stories, while leaving the days open enough to find your own rhythm.</p>
+            <p data-cms-key="home.about.body2">We believe in thoughtful pacing, curious stops, and travel that listens to the people and places that make an island feel like itself.</p>
+            <div class="about-values">
+              <span><i>01</i> FLEXIBLE ROUTES</span>
+              <span><i>02</i> ROOM TO WANDER</span>
+              <span><i>03</i> MADE AROUND YOU</span>
+            </div>
+            <a href="#contact" class="text-link">LET'S PLAN SOMETHING <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+      </section>
+
+      <section class="content-section faq-section" id="faq" aria-labelledby="faq-title">
+        <div class="content-shell reveal-group">
+          <div class="section-heading faq-heading">
+            <div>
+              <p class="eyebrow rust-label">GOOD TO KNOW</p>
+              <h2 class="editorial-title" id="faq-title"><span data-word>A FEW</span> <span data-word>QUESTIONS</span></h2>
+            </div>
+            <p class="section-intro">A little clarity before the daydream turns into a route.</p>
+          </div>
+          <div class="faq-list">
+            <details>
+              <summary><span class="faq-question" data-cms-key="home.faq.q1">Can I change one of the sample packages?</span><span aria-hidden="true">+</span></summary>
+              <p data-cms-key="home.faq.a1">Yes. The routes are starting points. Use the inquiry form to share the places, pace, and kind of stay you have in mind.</p>
+            </details>
+            <details>
+              <summary><span class="faq-question" data-cms-key="home.faq.q2">How much time should I allow?</span><span aria-hidden="true">+</span></summary>
+              <p data-cms-key="home.faq.a2">A week works well for a more focused route. With ten days or more, you can usually combine highlands, heritage, and time by the coast at an easier pace.</p>
+            </details>
+            <details>
+              <summary><span class="faq-question" data-cms-key="home.faq.q3">Can the trip work for families or a small group?</span><span aria-hidden="true">+</span></summary>
+              <p data-cms-key="home.faq.a3">Routes can be adjusted for different ages, interests, and energy levels. Mention your group when you get in touch so the itinerary can be shaped around you.</p>
+            </details>
+            <details>
+              <summary><span class="faq-question" data-cms-key="home.faq.q4">Does the contact form send a message?</span><span aria-hidden="true">+</span></summary>
+              <p data-cms-key="home.faq.a4">Yes. Your message is submitted to the Nehar Travels server and saved for follow-up. You can also reach us through WhatsApp.</p>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact-section" id="contact" aria-labelledby="contact-title">
+        <div class="contact-shell reveal-group">
+          <div class="contact-copy">
+            <p class="eyebrow">YOUR ISLAND STORY STARTS HERE</p>
+            <h2 class="editorial-title" id="contact-title"><span data-word>LET'S</span> <span data-word>MAKE A</span> <span data-word>ROUTE</span></h2>
+            <p data-cms-key="home.contact.description">Tell us what draws you to Sri Lanka. Send a note and we’ll start shaping a route around you.</p>
+            <span class="contact-coordinate">A SLOWER JOURNEY, STARTING WITH A NOTE.</span>
+          </div>
+          <form class="contact-form" id="contact-form">
+            <label>Your name<input name="name" type="text" autocomplete="name" placeholder="How should we greet you?" required></label>
+            <label>Email address<input name="email" type="email" autocomplete="email" placeholder="you@example.com" required></label>
+            <label>What are you dreaming of?
+              <select name="interest" id="contact-interest" required>
+                <option value="" selected disabled>Choose a starting point</option>
+                <option>Culture &amp; highlands</option>
+                <option>Wildlife &amp; wilderness</option>
+                <option>Southern coast</option>
+                <option>A little of everything</option>
+              </select>
+            </label>
+            <label>Your note<textarea name="message" id="contact-message" rows="3" placeholder="Places, pace, dates, or anything else…" required></textarea></label>
+            <button class="contact-submit" type="submit">SEND A NOTE <span aria-hidden="true">↗</span></button>
+            <p class="form-status" id="form-status" role="status" aria-live="polite">Your note will be sent to the Nehar Travels server.</p>
+            <a class="contact-quote-link" href="quote.html">OR PLAN A TRIP · GET A FREE QUOTE <span aria-hidden="true">↗</span></a>
+          </form>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="footer-brand">
+        <a href="#home" class="footer-wordmark">Nehar Travels</a>
+        <p data-cms-key="shared.footerTagline">A field guide to slower, more personal journeys through Sri Lanka.</p>
+      </div>
+      <div class="footer-column"><strong>EXPLORE</strong><a href="destinations.html">Destinations</a><a href="packages.html">Tour packages</a></div>
+      <div class="footer-column"><strong>NEHAR TRAVELS</strong><a href="#about">Our approach</a><a href="#reviews">Traveler notes</a><a href="#faq">FAQs</a><a href="admin.html">Client portal ↗</a></div>
+      <div class="footer-column footer-last"><strong>START A JOURNEY</strong><a href="quote.html">Get my free quote ↗</a><a href="#contact">Contact us</a><a href="#home">Back to top ↑</a></div>
+      <div class="footer-bottom"><span>Made with ❤️ by Oshadha D. Liyanage</span><span>© 2027 Nehar Travels. All Rights Reserved.</span><span>IMAGES VIA <a href="https://unsplash.com" target="_blank" rel="noreferrer">UNSPLASH</a></span></div>
+    </footer>
+    <div class="floating-actions" aria-label="Quick actions">
+      <a class="floating-action floating-top-button" href="#top" aria-label="Back to top" title="Back to top">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 19V5M6 11l6-6 6 6"></path></svg>
+      </a>
+      <a class="floating-action floating-whatsapp-button" href="https://wa.me/94762790528" target="_blank" rel="noopener noreferrer" aria-label="Chat with Nehar Travels on WhatsApp" title="Chat with us on WhatsApp">
+        <svg aria-hidden="true" viewBox="0 0 32 32"><path d="M16.02 3.1c-7.1 0-12.88 5.72-12.88 12.76 0 2.25.6 4.45 1.75 6.38L3.02 28.9l6.87-1.79a12.98 12.98 0 0 0 6.13 1.54h.01c7.1 0 12.88-5.72 12.88-12.76S23.13 3.1 16.02 3.1Zm0 23.39h-.01a10.7 10.7 0 0 1-5.45-1.48l-.39-.23-4.08 1.06 1.09-3.94-.25-.4a10.48 10.48 0 0 1-1.62-5.64c0-5.9 4.81-10.7 10.72-10.7 2.86 0 5.55 1.11 7.57 3.14a10.58 10.58 0 0 1 3.14 7.55c0 5.9-4.81 10.7-10.72 10.7Zm5.88-8.02c-.32-.16-1.9-.94-2.2-1.05-.3-.1-.51-.16-.73.16-.21.32-.84 1.05-1.03 1.27-.19.21-.38.24-.7.08-.33-.16-1.37-.5-2.61-1.59-.97-.86-1.62-1.92-1.81-2.24-.19-.32-.02-.49.14-.65.14-.14.32-.38.48-.57.16-.19.21-.32.32-.54.1-.21.05-.4-.03-.56-.08-.16-.73-1.75-1-2.4-.26-.63-.53-.55-.73-.56h-.62c-.22 0-.57.08-.87.4-.3.32-1.14 1.1-1.14 2.68s1.17 3.1 1.33 3.31c.16.21 2.3 3.5 5.58 4.9.78.33 1.39.53 1.87.68.79.25 1.51.21 2.08.13.63-.1 1.9-.78 2.17-1.53.27-.75.27-1.4.19-1.53-.08-.14-.3-.22-.62-.38Z"></path></svg>
+      </a>
+    </div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#eee8da">
+  <meta name="description" content="Private Nehar Travels client portal for website copy and travel enquiries.">
+  <meta name="robots" content="noindex,nofollow">
+  <title>Client Portal — Nehar Travels</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@11..100,400;11..100,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./admin.css">
+  <script src="./admin.js" defer></script>
+</head>
+<body>
+  <div class="admin-shell">
+    <header class="portal-header">
+      <a class="portal-brand" href="index.html"><span class="portal-brand-mark">N</span><span>Nehar Travels<small>CLIENT PORTAL</small></span></a>
+      <div class="portal-header-actions">
+        <a class="public-site-link" href="index.html">View website <span aria-hidden="true">↗</span></a>
+        <button id="logout-button" class="logout-button" type="button" hidden>Sign out</button>
+      </div>
+    </header>
+
+    <main class="portal-main">
+      <section id="login-view" class="login-layout">
+        <div class="login-intro">
+          <p class="portal-eyebrow">YOUR PRIVATE WORKSPACE</p>
+          <h1>A smoother way to run your travel site.</h1>
+          <p>Update the words visitors see and keep every trip enquiry in one calm, organized place.</p>
+          <div class="login-feature-list"><span><i>01</i> Edit your website copy</span><span><i>02</i> Review quote requests</span><span><i>03</i> Track follow-ups</span></div>
+        </div>
+        <form class="login-card" id="login-form">
+          <p class="portal-eyebrow">WELCOME BACK</p>
+          <h2>Sign in to your portal</h2>
+          <label for="portal-password">Portal password</label>
+          <input id="portal-password" type="password" autocomplete="current-password" required>
+          <button class="primary-button" type="submit">OPEN MY PORTAL <span aria-hidden="true">→</span></button>
+          <p id="login-status" class="form-message" role="status" aria-live="polite"></p>
+          <p class="login-help">The local server displays your password when it starts.</p>
+        </form>
+      </section>
+
+      <section id="dashboard-view" hidden>
+        <div class="dashboard-heading">
+          <div><p class="portal-eyebrow">NEHAR TRAVELS · PRIVATE PORTAL</p><h1>Your studio</h1><p>Manage your website copy and keep new enquiries moving.</p></div>
+          <div class="dashboard-date" id="today-label"></div>
+        </div>
+
+        <section class="stats-grid" aria-label="Request overview">
+          <article class="stat-card stat-card-highlight"><span>NEW REQUESTS</span><strong id="new-count">0</strong><small>Need a follow-up</small></article>
+          <article class="stat-card"><span>ALL REQUESTS</span><strong id="all-count">0</strong><small>Saved in your inbox</small></article>
+          <article class="stat-card"><span>TRIP QUOTES</span><strong id="quote-count">0</strong><small>Detailed trip plans</small></article>
+          <article class="stat-card"><span>CONTACT NOTES</span><strong id="contact-count">0</strong><small>Quick messages</small></article>
+        </section>
+
+        <nav class="portal-tabs" aria-label="Portal sections" role="tablist">
+          <button class="portal-tab is-active" type="button" role="tab" aria-selected="true" data-portal-view="overview">Overview</button>
+          <button class="portal-tab" type="button" role="tab" aria-selected="false" data-portal-view="requests">Requests <span id="tab-new-count">0</span></button>
+          <button class="portal-tab" type="button" role="tab" aria-selected="false" data-portal-view="listings">Listings</button>
+          <button class="portal-tab" type="button" role="tab" aria-selected="false" data-portal-view="content">Website content</button>
+        </nav>
+
+        <section class="portal-panel" id="overview-panel" data-view-panel="overview" role="tabpanel">
+          <div class="panel-heading"><div><p class="portal-eyebrow">THE LATEST</p><h2>Recent requests</h2></div><button class="quiet-button" type="button" data-open-requests>View all requests <span aria-hidden="true">→</span></button></div>
+          <div id="recent-requests" class="recent-request-list"></div>
+        </section>
+
+        <section class="portal-panel" id="requests-panel" data-view-panel="requests" role="tabpanel" hidden>
+          <div class="panel-heading"><div><p class="portal-eyebrow">YOUR CLIENT INBOX</p><h2>Travel requests</h2><p>Review the details, add a private note, and update each follow-up status.</p></div><button id="refresh-requests" class="quiet-button" type="button">Refresh <span aria-hidden="true">↻</span></button></div>
+          <div class="request-toolbar">
+            <div class="request-filters" role="group" aria-label="Filter requests">
+              <button class="request-filter is-active" type="button" data-request-kind="all">All</button>
+              <button class="request-filter" type="button" data-request-kind="quote">Quote requests</button>
+              <button class="request-filter" type="button" data-request-kind="contact">Contact notes</button>
+            </div>
+            <label class="request-search"><span class="sr-only">Search requests</span><input id="request-search" type="search" placeholder="Search name or email"></label>
+          </div>
+          <p id="request-status" class="form-message" role="status" aria-live="polite"></p>
+          <div id="request-list" class="request-list"></div>
+        </section>
+
+        <section class="portal-panel listings-workspace" id="listings-panel" data-view-panel="listings" role="tabpanel" hidden>
+          <div class="listings-intro"><div><p class="portal-eyebrow">YOUR PLACES &amp; ITINERARIES</p><h2>Shape your collection.</h2><p>Keep every destination and route up to date. Your saved listings appear on the public pages.</p></div><div class="listings-intro-mark" aria-hidden="true">N<span>✦</span></div></div>
+          <div class="listing-toolbar">
+            <div class="listing-manager-tabs" role="group" aria-label="Choose listing type">
+            <button class="listing-manager-tab is-active" type="button" data-list-kind="destinations">Destinations</button>
+            <button class="listing-manager-tab" type="button" data-list-kind="packages">Tour packages</button>
+            </div>
+            <button id="add-listing" class="primary-button listing-add-button" type="button"><span aria-hidden="true">＋</span> Add destination</button>
+          </div>
+          <div class="listing-summary-row"><p id="listing-kind-description" class="listing-kind-description">Places travelers can visit in Sri Lanka.</p><span id="listing-total" class="listing-total">0 LISTINGS</span></div>
+          <div id="listing-items" class="listing-editor-list"></div>
+          <div class="listing-manager-actions"><p id="listing-status" class="form-message" role="status" aria-live="polite"></p><button id="save-listings" class="primary-button" type="button">SAVE LISTINGS <span aria-hidden="true">✓</span></button></div>
+        </section>
+
+        <section class="portal-panel" id="content-panel" data-view-panel="content" role="tabpanel" hidden>
+          <div class="panel-heading"><div><p class="portal-eyebrow">YOUR WEBSITE, YOUR WORDS</p><h2>Edit website content</h2><p>Update headings and descriptions. Changes appear on the public pages after you save and refresh them.</p></div></div>
+          <div class="content-editor-notice"><span aria-hidden="true">✦</span><p>These controls edit the text and titles currently connected to the portal. Page layout and photos are managed separately.</p></div>
+          <form id="content-form">
+            <div id="content-groups" class="content-groups"><p class="loading-copy">Loading your editable content…</p></div>
+            <div class="content-save-row"><p id="content-status" class="form-message" role="status" aria-live="polite"></p><button class="primary-button" type="submit">SAVE WEBSITE COPY <span aria-hidden="true">✓</span></button></div>
+          </form>
+        </section>
+      </section>
+    </main>
+
+    <footer class="portal-footer"><span>Made with ❤️ by Oshadha D. Liyanage</span><span>© 2027 Nehar Travels. All Rights Reserved.</span><span>Private client portal · <a href="index.html">Return to the website</a></span></footer>
+  </div>
+</body>
+</html>

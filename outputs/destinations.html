@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ece3d1">
+  <meta name="description" content="Explore Sri Lanka by place: the Cultural Triangle, hill country, southern coast, and wild landscapes.">
+  <title>Destinations in Sri Lanka — Nehar Travels</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@11..100,400;11..100,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+  <link rel="stylesheet" href="./pages.css">
+  <script src="./site-content.js" defer></script>
+  <script src="./floating-actions.js" defer></script>
+  <script src="./site-listings.js" defer></script>
+  <script src="./pages.js" defer></script>
+</head>
+<body class="destinations-page">
+  <div class="grain" aria-hidden="true"></div>
+  <div class="site">
+    <header class="site-nav" id="top" aria-label="Main navigation">
+      <button class="nav-action menu-trigger" type="button" aria-expanded="false" aria-controls="menu-panel">
+        <span class="menu-mark" aria-hidden="true"><i></i><i></i></span><span class="nav-word">MENU</span>
+      </button>
+      <a class="wordmark" href="index.html" aria-label="Nehar Travels home">
+        <span class="wordmark-title">Nehar Travels</span><span class="wordmark-subtitle">JOURNEYS IN SRI LANKA</span>
+      </a>
+      <div class="nav-right">
+        <button class="nav-action search-trigger" type="button" aria-expanded="false" aria-controls="search-panel">
+          <svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="6.4"></circle><path d="m15.5 15.5 4.2 4.2"></path></svg><span class="nav-word">SEARCH</span>
+        </button>
+        <a class="nav-quote-button" href="quote.html"><span class="quote-long">GET MY FREE QUOTE</span><span class="quote-short">FREE QUOTE</span><span aria-hidden="true">↗</span></a>
+      </div>
+    </header>
+    <nav class="nav-panel" id="menu-panel" aria-label="Explore Nehar Travels" hidden>
+      <a href="index.html">Home <span>00</span></a>
+      <a href="packages.html">Tour packages <span>01</span></a>
+      <a href="destinations.html">Destinations <span>02</span></a>
+      <a href="index.html#reviews">Traveler notes <span>03</span></a>
+      <a href="index.html#about">About <span>04</span></a>
+      <a href="index.html#faq">FAQ <span>05</span></a>
+      <a href="index.html#contact">Contact us <span>↗</span></a>
+    </nav>
+    <form class="search-panel" id="search-panel" role="search" hidden>
+      <label for="site-search">FIND A PLACE OR EXPERIENCE</label>
+      <div class="search-row">
+        <input id="site-search" type="search" placeholder="Try Ella, coast, wildlife…" autocomplete="off">
+        <button type="submit" aria-label="Search destinations"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h15M13 5l7 7-7 7"></path></svg></button>
+      </div>
+      <p class="page-search-status" role="status" aria-live="polite"></p>
+    </form>
+
+    <main>
+      <section class="page-hero destination-page-hero">
+        <img class="page-hero-image" src="https://images.unsplash.com/photo-1559038331-02f4bae92a3d?auto=format&amp;fit=crop&amp;w=2200&amp;q=88" alt="Sigiriya rising above the forest at dawn">
+        <div class="page-hero-copy">
+          <p class="eyebrow" data-cms-key="destinations.hero.eyebrow">A SMALL ISLAND, MANY WORLDS</p>
+          <h1 data-cms-key="destinations.hero.title">Find your<br>kind of Sri Lanka.</h1>
+          <p data-cms-key="destinations.hero.description">Ancient stone, cool green hills, open wilderness, and a long coast. Start with the places that call to you.</p>
+          <a class="page-hero-cta" href="#destination-list"><span data-cms-key="destinations.hero.cta">EXPLORE DESTINATIONS</span> <span aria-hidden="true">↓</span></a>
+        </div>
+        <span class="page-hero-index">PLACES &amp; LANDSCAPES · SRI LANKA</span>
+      </section>
+
+      <section class="page-listing-section" id="destination-list">
+        <div class="page-shell">
+          <div class="page-section-heading">
+            <div><p class="eyebrow rust-label" data-cms-key="destinations.list.eyebrow">CHOOSE A DIRECTION</p><h2 data-cms-key="destinations.list.title">Places to begin.</h2></div>
+            <p data-cms-key="destinations.list.description">Each stop has its own pace. Combine a few, or let one place hold the whole journey.</p>
+          </div>
+          <div class="filter-bar" role="group" aria-label="Filter destinations">
+            <button class="filter-button is-active" type="button" data-filter="all" aria-pressed="true">ALL PLACES</button>
+            <button class="filter-button" type="button" data-filter="culture" aria-pressed="false">CULTURE</button>
+            <button class="filter-button" type="button" data-filter="highlands" aria-pressed="false">HILL COUNTRY</button>
+            <button class="filter-button" type="button" data-filter="coast" aria-pressed="false">COAST</button>
+            <button class="filter-button" type="button" data-filter="wildlife" aria-pressed="false">WILDLIFE</button>
+            <span class="filter-count" id="filter-count" aria-live="polite">6 PLACES</span>
+          </div>
+          <div class="destination-listing-grid filter-grid">
+            <article class="listing-card destination-listing-card" id="sigiriya" data-filter-card data-categories="culture">
+              <div class="listing-image"><img src="https://images.unsplash.com/photo-1559038331-02f4bae92a3d?auto=format&amp;fit=crop&amp;w=1000&amp;q=84" alt="Sigiriya above the forest canopy" loading="lazy"><span>01 · CULTURAL TRIANGLE</span></div>
+              <div class="listing-card-copy"><p class="listing-kicker">STONE · FOREST · FIRST LIGHT</p><h3>Sigiriya &amp; Dambulla</h3><p>Follow ancient paths through the island’s cultural heart, with time to look beyond the landmarks.</p><a href="quote.html?destination=sigiriya">PLAN A ROUTE <span aria-hidden="true">↗</span></a></div>
+            </article>
+            <article class="listing-card destination-listing-card" id="kandy" data-filter-card data-categories="culture highlands">
+              <div class="listing-image"><img src="https://images.unsplash.com/photo-1665849050332-8d5d7e59afb6?auto=format&amp;fit=crop&amp;w=1000&amp;q=84" alt="The Temple of the Sacred Tooth Relic in Kandy" loading="lazy"><span>02 · CENTRAL HILLS</span></div>
+              <div class="listing-card-copy"><p class="listing-kicker">GARDENS · HERITAGE · HILLS</p><h3>Kandy</h3><p>A lively hill city and a natural pause between the Cultural Triangle and tea country.</p><a href="quote.html?destination=kandy">PLAN A ROUTE <span aria-hidden="true">↗</span></a></div>
+            </article>
+            <article class="listing-card destination-listing-card" id="ella" data-filter-card data-categories="highlands">
+              <div class="listing-image"><img src="https://images.unsplash.com/photo-1559038267-bfa6d8d3a160?auto=format&amp;fit=crop&amp;w=1000&amp;q=84" alt="A blue train crossing Sri Lanka's green hill country" loading="lazy"><span>03 · HILL COUNTRY</span></div>
+              <div class="listing-card-copy"><p class="listing-kicker">RAILWAYS · RIDGELINES · TEA</p><h3>Ella</h3><p>Take the scenic route into a landscape of tea gardens, forest paths, and far-reaching views.</p><a href="quote.html?destination=ella">PLAN A ROUTE <span aria-hidden="true">↗</span></a></div>
+            </article>
+            <article class="listing-card destination-listing-card" id="nuwara-eliya" data-filter-card data-categories="highlands">
+              <div class="listing-image"><img src="https://images.unsplash.com/photo-1559038300-07cb5d6c3d27?auto=format&amp;fit=crop&amp;w=1000&amp;q=84" alt="Curving rows of tea across the highlands" loading="lazy"><span>04 · TEA COUNTRY</span></div>
+              <div class="listing-card-copy"><p class="listing-kicker">COOL AIR · TEA ESTATES · SLOW DAYS</p><h3>Nuwara Eliya</h3><p>Make room for misty mornings and an unhurried look at the highland tea country.</p><a href="quote.html?destination=nuwara-eliya">PLAN A ROUTE <span aria-hidden="true">↗</span></a></div>
+            </article>
+            <article class="listing-card destination-listing-card" id="galle" data-filter-card data-categories="coast">
+              <div class="listing-image"><img src="https://images.unsplash.com/photo-1704797390682-76479a29dc9a?auto=format&amp;fit=crop&amp;w=1000&amp;q=84" alt="Galle Fort's ramparts beside the Indian Ocean" loading="lazy"><span>05 · SOUTHERN COAST</span></div>
+              <div class="listing-card-copy"><p class="listing-kicker">OLD WALLS · SALT AIR · OCEAN</p><h3>Galle</h3><p>Wander the old fort, then follow the coastline toward beaches, coves, and small towns.</p><a href="quote.html?destination=galle">PLAN A ROUTE <span aria-hidden="true">↗</span></a></div>
+            </article>
+            <article class="listing-card destination-listing-card" id="yala" data-filter-card data-categories="wildlife">
+              <div class="listing-image"><img src="https://images.unsplash.com/photo-1677741447050-e166cf1a1f14?auto=format&amp;fit=crop&amp;w=1000&amp;q=84" alt="An Asian elephant moving through green forest" loading="lazy"><span>06 · WILD PLACES</span></div>
+              <div class="listing-card-copy"><p class="listing-kicker">FOREST · OPEN COUNTRY · WILDLIFE</p><h3>Yala &amp; the wild south</h3><p>Build in space for nature, open landscapes, and responsible wildlife experiences.</p><a href="quote.html?destination=yala">PLAN A ROUTE <span aria-hidden="true">↗</span></a></div>
+            </article>
+          </div>
+          <p class="no-results" id="no-results" hidden>No places matched that search. Try another name or choose a category.</p>
+        </div>
+      </section>
+
+      <section class="page-cta-section">
+        <div class="page-cta-card"><p class="eyebrow">START WITH WHAT YOU LOVE</p><h2>We’ll help shape the route.</h2><p>Tell us your dates, pace, and the places you’re curious about.</p><a href="quote.html" class="page-cta-button">GET MY FREE QUOTE <span aria-hidden="true">↗</span></a></div>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="footer-brand"><a href="index.html" class="footer-wordmark">Nehar Travels</a><p data-cms-key="shared.footerTagline">A field guide to slower, more personal journeys through Sri Lanka.</p></div>
+      <div class="footer-column"><strong>EXPLORE</strong><a href="destinations.html">Destinations</a><a href="packages.html">Tour packages</a></div>
+      <div class="footer-column"><strong>NEHAR TRAVELS</strong><a href="index.html#about">Our approach</a><a href="index.html#reviews">Traveler notes</a><a href="index.html#faq">FAQs</a><a href="admin.html">Client portal ↗</a></div>
+      <div class="footer-column footer-last"><strong>START A JOURNEY</strong><a href="quote.html">Get my free quote ↗</a><a href="index.html#contact">Contact us</a><a href="index.html">Back to home ↑</a></div>
+      <div class="footer-bottom"><span>Made with ❤️ by Oshadha D. Liyanage</span><span>© 2027 Nehar Travels. All Rights Reserved.</span><span>IMAGES VIA <a href="https://unsplash.com" target="_blank" rel="noreferrer">UNSPLASH</a></span></div>
+    </footer>
+    <div class="floating-actions" aria-label="Quick actions">
+      <a class="floating-action floating-top-button" href="#top" aria-label="Back to top" title="Back to top"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 19V5M6 11l6-6 6 6"></path></svg></a>
+      <a class="floating-action floating-whatsapp-button" href="https://wa.me/94762790528" target="_blank" rel="noopener noreferrer" aria-label="Chat with Nehar Travels on WhatsApp" title="Chat with us on WhatsApp"><svg aria-hidden="true" viewBox="0 0 32 32"><path d="M16.02 3.1c-7.1 0-12.88 5.72-12.88 12.76 0 2.25.6 4.45 1.75 6.38L3.02 28.9l6.87-1.79a12.98 12.98 0 0 0 6.13 1.54h.01c7.1 0 12.88-5.72 12.88-12.76S23.13 3.1 16.02 3.1Zm0 23.39h-.01a10.7 10.7 0 0 1-5.45-1.48l-.39-.23-4.08 1.06 1.09-3.94-.25-.4a10.48 10.48 0 0 1-1.62-5.64c0-5.9 4.81-10.7 10.72-10.7 2.86 0 5.55 1.11 7.57 3.14a10.58 10.58 0 0 1 3.14 7.55c0 5.9-4.81 10.7-10.72 10.7Zm5.88-8.02c-.32-.16-1.9-.94-2.2-1.05-.3-.1-.51-.16-.73.16-.21.32-.84 1.05-1.03 1.27-.19.21-.38.24-.7.08-.33-.16-1.37-.5-2.61-1.59-.97-.86-1.62-1.92-1.81-2.24-.19-.32-.02-.49.14-.65.14-.14.32-.38.48-.57.16-.19.21-.32.32-.54.1-.21.05-.4-.03-.56-.08-.16-.73-1.75-1-2.4-.26-.63-.53-.55-.73-.56h-.62c-.22 0-.57.08-.87.4-.3.32-1.14 1.1-1.14 2.68s1.17 3.1 1.33 3.31c.16.21 2.3 3.5 5.58 4.9.78.33 1.39.53 1.87.68.79.25 1.51.21 2.08.13.63-.1 1.9-.78 2.17-1.53.27-.75.27-1.4.19-1.53-.08-.14-.3-.22-.62-.38Z"></path></svg></a>
+    </div>
+  </div>
+</body>
+</html>
