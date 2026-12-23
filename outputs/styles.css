@@ -994,13 +994,7 @@ body {
     letter-spacing: -0.8px;
 }
 
-@media (max-width: 600px) {
-    .package-title {
-        white-space: normal;
-        text-wrap: balance;
-        font-size: clamp(22px, 6vw, 27px);
-    }
-}
+
 
 /* Keep package titles together on desktop */
 @media (min-width: 601px) {
