@@ -14,18 +14,26 @@
   let currentScroll = window.scrollY;
   let recorderAnimation = null;
 
-  const splitWord = (word) => {
-    if (word.dataset.split === "true") return;
-    word.dataset.split = "true";
-    const source = word.textContent;
-    word.textContent = "";
-    for (const character of source) {
-      const letter = document.createElement("span");
-      letter.className = "letter";
-      letter.textContent = character;
-      word.append(letter);
+
+const splitWord = (word) => {
+  if (!word || word.dataset.split === "true") return;
+
+  word.dataset.split = "true";
+  const source = word.textContent;
+  word.textContent = "";
+
+  for (const character of source) {
+    if (character === " ") {
+      word.append(document.createTextNode("\u00A0"));
+      continue;
     }
-  };
+
+    const letter = document.createElement("span");
+    letter.className = "letter";
+    letter.textContent = character;
+    word.append(letter);
+  }
+};
 
   splitWord(document.querySelector("[data-hero-title]"));
   document.querySelectorAll("[data-word]").forEach(splitWord);
