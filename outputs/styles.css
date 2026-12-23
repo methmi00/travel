@@ -985,3 +985,19 @@ body {
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
 }
+
+
+/* Fix package title wrapping */
+.package-title {
+    white-space: nowrap;
+    font-size: clamp(18px, 1.75vw, 27px);
+    letter-spacing: -0.8px;
+}
+
+@media (max-width: 600px) {
+    .package-title {
+        white-space: normal;
+        text-wrap: balance;
+        font-size: clamp(22px, 6vw, 27px);
+    }
+}
