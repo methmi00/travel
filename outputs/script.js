@@ -109,7 +109,7 @@ const splitWord = (word) => {
           observer.unobserve(entry.target);
         }
       });
-    }, { threshold: .35 });
+    }, { threshold: .05 });
     document.querySelectorAll(".reveal-group").forEach((group) => observer.observe(group));
   } else if (!recorderMode) {
     document.querySelectorAll(".reveal-group").forEach(reveal);
@@ -124,23 +124,19 @@ const splitWord = (word) => {
     reviewToggle.firstChild.textContent = paused ? "PLAY " : "PAUSE ";
     reviewMarquee.classList.toggle("is-paused", paused);
   });
-
   const menuButton = document.querySelector(".menu-trigger");
   const searchButton = document.querySelector(".search-trigger");
   const menuPanel = document.querySelector("#menu-panel");
   const searchPanel = document.querySelector("#search-panel");
-  const setPanel = (button, panel, open) => {
-    button.setAttribute("aria-expanded", String(open));
-    panel.hidden = !open;
-  };
+  const setPanel = (button, panel, open) => { button.setAttribute("aria-expanded", String(open)); panel.hidden = !open; };
   menuButton.addEventListener("click", () => {
     const open = menuButton.getAttribute("aria-expanded") !== "true";
     setPanel(searchButton, searchPanel, false);
     setPanel(menuButton, menuPanel, open);
   });
   searchButton.addEventListener("click", () => {
-    const open = searchButton.getAttribute("aria-expanded") !== "true";
     setPanel(menuButton, menuPanel, false);
+    const open = searchButton.getAttribute("aria-expanded") !== "true";
     setPanel(searchButton, searchPanel, open);
     if (open) searchPanel.querySelector("input").focus();
   });
