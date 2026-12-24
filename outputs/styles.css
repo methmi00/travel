@@ -1105,6 +1105,14 @@ body {
   transform: none;
   animation: none;
 }
+/* Hold the first review in place until the marquee enters the viewport. */
+.review-marquee .review-track { animation-play-state: paused; }
+.review-marquee.is-in-view .review-track { animation-play-state: running; }
+.review-marquee.is-in-view:focus-within .review-track,
+.review-marquee.is-in-view.is-paused .review-track { animation-play-state: paused; }
+@media (hover: hover) and (pointer: fine) {
+  .review-marquee.is-in-view:hover .review-track { animation-play-state: paused; }
+}
 .review-heading .editorial-title [data-word] { white-space: nowrap; }
 @media (max-width: 480px) {
   .quick-quote-form { grid-template-columns: minmax(0, 1fr); }
@@ -1112,4 +1120,32 @@ body {
 @media (prefers-reduced-motion: reduce) {
   .review-marquee { overflow-x: auto; }
   .review-grid[aria-hidden="true"] { display: none; }
+}
+
+/* Fit the statement to the viewport, including Safari's grid sizing. */
+.statement {
+  grid-template-columns: minmax(0, 1fr);
+  overflow: clip;
+}
+.statement-inner { min-width: 0; max-width: 100%; }
+.ui-arrow {
+  display: inline-block;
+  width: 16px;
+  height: 16px;
+  min-width: 16px;
+  vertical-align: -.15em;
+  flex-shrink: 0;
+}
+@media (max-width: 760px) {
+  .statement-title { width: 100%; }
+  .statement-line {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: baseline;
+    column-gap: .12em;
+    white-space: normal;
+  }
+  .statement-line .word { max-width: 100%; white-space: normal; }
+  .statement-line .photo-pill { margin: 0; }
 }

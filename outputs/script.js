@@ -1,3 +1,32 @@
+// Start the testimonial motion when it is first visible, independently of CMS requests.
+(() => {
+  const toggle = document.querySelector(".review-toggle");
+  const marquee = document.querySelector(".review-marquee");
+  if (!toggle || !marquee) return;
+
+  toggle.addEventListener("click", () => {
+    const paused = toggle.getAttribute("aria-pressed") !== "true";
+    toggle.setAttribute("aria-pressed", String(paused));
+    toggle.setAttribute("aria-label", paused ? "Play traveler reviews" : "Pause traveler reviews");
+    toggle.firstChild.textContent = paused ? "PLAY " : "PAUSE ";
+    toggle.querySelector("span").textContent = paused ? "\u25b6\ufe0e" : "Ⅱ";
+    marquee.classList.toggle("is-paused", paused);
+  });
+
+  const start = () => marquee.classList.add("is-in-view");
+  if ("IntersectionObserver" in window) {
+    const observer = new IntersectionObserver((entries) => {
+      if (entries.some((entry) => entry.isIntersecting)) {
+        start();
+        observer.disconnect();
+      }
+    }, { rootMargin: "0px 0px 80px 0px", threshold: 0 });
+    observer.observe(marquee);
+  } else {
+    start();
+  }
+})();
+
 (async () => {
   if (window.siteContentReady) await window.siteContentReady;
   if (window.siteListingsReady) await window.siteListingsReady;
@@ -115,15 +144,6 @@ const splitWord = (word) => {
     document.querySelectorAll(".reveal-group").forEach(reveal);
   }
 
-  const reviewToggle = document.querySelector(".review-toggle");
-  const reviewMarquee = document.querySelector(".review-marquee");
-  reviewToggle.addEventListener("click", () => {
-    const paused = reviewToggle.getAttribute("aria-pressed") !== "true";
-    reviewToggle.setAttribute("aria-pressed", String(paused));
-    reviewToggle.setAttribute("aria-label", paused ? "Play traveler reviews" : "Pause traveler reviews");
-    reviewToggle.firstChild.textContent = paused ? "PLAY " : "PAUSE ";
-    reviewMarquee.classList.toggle("is-paused", paused);
-  });
   const menuButton = document.querySelector(".menu-trigger");
   const searchButton = document.querySelector(".search-trigger");
   const menuPanel = document.querySelector("#menu-panel");
@@ -185,7 +205,7 @@ const splitWord = (word) => {
       });
       const result = await response.json();
       if (!response.ok) throw new Error(result.error || "Unable to send your note.");
-      status.textContent = "Thanks — your note has been sent to Nehar Travels.";
+      status.textContent = "Thanks — your note has been sent to ODL Travels.";
       form.reset();
     } catch (error) {
       status.textContent = error instanceof TypeError
